@@ -171,4 +171,5 @@ Protected endpoints require a JWT Bearer token.
 ## Author
 
 HASNIYA BANU
+
 Developed as a MERN Stack Library and Book Rental Management System project.
